@@ -1,0 +1,8 @@
+question,test,result,p_value,effect_size
+Late vs on-time review score,Mann-Whitney U,2.27 vs 4.29,< 0.001,rank-biserial r = -0.64
+Score across the 5 delivery groups,Kruskal-Wallis,"medians 5, 5, 5, 3, 1",< 0.001,epsilon^2 = 0.105
+Days vs promise and score,Spearman,rho = -0.18,< 0.001,rho = -0.18
+"1-2 star reviews, late vs on time",Chi-square,62.4% vs 9.2%,< 0.001,OR = 16.3 (15.4-17.3)
+Late rate across top 10 states,Chi-square,4.1% to 12.2%,< 0.001,Cramer's V = 0.12
+"Late rate, Rio vs Sao Paulo",Two-proportion z-test,12.1% vs 4.5%,< 0.001,diff = 7.6% (7.0% to 8.3%)
+"Order value, 2017 vs 2018",Welch t-test (log),median R$ 85 vs 88,0.209,Cohen's d = 0.01
